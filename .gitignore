@@ -1,0 +1,33 @@
+
+# API keys and secrets
+.streamlit/secrets.toml
+.env
+.env.*
+
+# Private datasets
+data/
+*.csv
+*.xlsx
+*.xls
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Temporary files
+*.swp
+*.swo
+.DS_Store
+
+# Model artifacts
+*.pkl
+*.joblib
+
+# Test cache
+.pytest_cache/
