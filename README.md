@@ -14,6 +14,28 @@ InsightFlow AI is an AI-powered business analytics platform that transforms reta
 - **Customer Segmentation:** Segment customers using RFM analysis and K-Means clustering.
 - **AI Business Copilot:** Generate business insights and recommendations using Groq LLM.
 
+## Application Screenshots
+
+### 1. Overview Dashboard
+![Overview Top](screenshots/overview-top.png)
+![Overview Bottom](screenshots/overview-bottom.png)
+
+### 2. Sales Analytics
+![Sales Analytics](screenshots/sales-analytics.png)
+
+### 3. Data Explorer
+![Data Explorer](screenshots/data-explorer.png)
+
+### 4. Sales Forecasting
+![Forecast Lab](screenshots/forecast-lab.png)
+
+### 5. Anomaly Detection
+![Anomaly Monitor](screenshots/anomaly-monitor.png)
+
+### 6. Customer Segmentation
+![Customer Segmentation](screenshots/customer-segmentation.png)
+
+
 ## Tech Stack
 
 - Python
