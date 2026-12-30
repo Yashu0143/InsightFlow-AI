@@ -136,3 +136,8 @@ Artificial Intelligence and Machine Learning
 
 MIT License
 ```
+
+## Live Demo
+
+Experience InsightFlow AI:
+[Launch Live Application](https://insightflow-ai-cxacsiowxj2yzvarzecxhu.streamlit.app/)
